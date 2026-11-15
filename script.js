@@ -32,7 +32,19 @@ var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
       else v.pause();
     });
   }, { threshold: 0.4 });
-  vids.forEach(function (v) { io.observe(v); });
+  vids.forEach(function (v) {
+    var src = v.querySelector('source');
+    function toStill() {
+      io.unobserve(v);
+      var img = new Image();
+      img.src = v.poster; img.alt = v.getAttribute('aria-label') || '';
+      img.width = v.width; img.height = v.height;
+      if (v.parentNode) v.parentNode.replaceChild(img, v);
+    }
+    v.addEventListener('error', toStill);
+    if (src) src.addEventListener('error', toStill);
+    io.observe(v);
+  });
 })();
 
 // Contact form. Paste a form endpoint (for example a Formspree URL) into FORM_ENDPOINT to connect it to an inbox.
