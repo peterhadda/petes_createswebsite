@@ -211,3 +211,28 @@ form .btn{justify-self:start;border:0;cursor:pointer;margin-top:4px}
 /* more air where the dark studio header meets the cream sheet */
 .studio>.part-head{padding-block:clamp(44px,8vw,80px)}
 .studio>.part-head+.head{border-top:0;padding-top:clamp(48px,8vw,88px)}
+
+/* ---- all-formats pass: tablets, landscape phones, touch targets ---- */
+.offer-grid{grid-template-columns:1fr}
+@media (min-width:700px){
+  .offer-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cast-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .card h3{font-size:1.3rem}
+}
+@media (min-width:700px) and (max-width:899px){
+  .card{padding:8px 8px 16px}
+  .card .tag{font-size:.7rem;padding:3px 9px}
+  .card p:last-child{font-size:.88rem}
+}
+.nav nav a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
+.btn-nav{display:inline-flex;align-items:center;min-height:40px}
+.wordmark{display:inline-flex;align-items:center;min-height:44px}
+.more{display:inline-flex;align-items:center;min-height:44px;margin-top:6px}
+@media (max-width:600px){.nav nav a:not(.btn){display:none}}
+/* short screens (phone held sideways): keep the hero poster and videos inside the screen */
+@media (orientation:landscape) and (max-height:500px){
+  .hero-poster{max-width:260px}
+  .feature-video,.about-photo{max-width:230px}
+  .studio .work-grid{grid-template-columns:repeat(2,minmax(0,200px))}
+  .nav-in{padding-block:2px}
+}
