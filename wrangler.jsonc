@@ -1,0 +1,9 @@
+{
+  "name": "petes-createswebsite",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "keep_vars": true,
+  "assets": { "directory": "./", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "kv_namespaces": [{ "binding": "STATS" }],
+  "triggers": { "crons": ["7 * * * *", "23 7 * * 1"] }
+}

@@ -2,207 +2,160 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pete's Creates</title>
-<meta name="description" content="Pete's Creates makes AI-animated stories, commercials and websites. Home of Barely Built, the animated series about three friends running a thrift business from one apartment.">
+<meta name="claude:search" content="Studio website for Pete's Creates, a Montréal maker of AI films, animated series and commercials. Visitors watch the short film Humanity Gallery, see the most viewed reels and a follower growth chart, and send a project request.">
+<meta name="description" content="Pete's Creates is a Montréal studio making AI short films, animated series and commercials. Watch the work and start a project.">
+<link rel="canonical" href="https://petescreates.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pete's Creates">
-<meta property="og:title" content="Pete's Creates · Home of Barely Built">
-<meta property="og:description" content="AI-animated stories, commercials and websites. Watch Barely Built, the series about three friends and a business that's barely built.">
-<meta property="og:image" content="assets/01_poster_title.jpg">
-<meta property="og:image:alt" content="Barely Built Season 3 poster with Anna, Sienna, Peter and Ziggie the cat">
+<meta property="og:url" content="https://petescreates.com/">
+<meta property="og:title" content="Pete's Creates · AI films, series and commercials">
+<meta property="og:description" content="AI short films, animated series and commercials, made in Montréal.">
+<meta property="og:image" content="https://petescreates.com/assets/share.jpg">
+<meta property="og:image:alt" content="Close-up of the robot guide from the short film Humanity Gallery">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pete's Creates · Home of Barely Built">
-<meta name="twitter:description" content="AI-animated stories, commercials and websites. Watch Barely Built, the series about three friends and a business that's barely built.">
-<meta name="twitter:image" content="assets/01_poster_title.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="room" aria-hidden="true">
-  <picture>
-    <source media="(min-aspect-ratio: 1/1)" srcset="assets/bg_room_wide.jpg">
-    <img id="room-img" src="assets/bg_room_tall.jpg" alt="">
-  </picture>
-</div>
-
 <header class="nav">
-  <div class="wrap nav-in">
-    <a class="wordmark" href="#top">Pete's Creates</a>
+  <div class="wrap">
+    <a class="logo" href="#top">Pete's Creates</a>
     <nav aria-label="Main">
-      <a href="#cast">Cast</a>
-      <a href="#about">The series</a>
       <a href="#work">Work</a>
-      <a class="btn btn-nav" href="#contact">Work with me</a>
+      <a href="#growth">Growth</a>
+      <a href="#series" class="wide">Series</a>
+      <a href="#services" class="wide">Services</a>
+      <a class="btn small" href="#contact">Start a project</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
-
-  <!-- ============ PART 1: THE SERIES ============ -->
   <section class="hero wrap">
-    <div class="panel hero-copy">
-      <p class="note">Season 3 is here!</p>
-      <h1><span class="brand-name">Pete's Creates</span> makes AI-animated stories.</h1>
-      <p class="tag">The series</p>
-      <p class="series-title">Barely Built</p>
-      <p class="tagline">Three friends. One apartment. A business that's barely built.</p>
-      <p class="lead">They thrift clothes, restyle them and sell them online from Anna's living room. It's a warm, funny series about being broke, figuring out adult life and building something of their own.</p>
-      <div class="cta-row">
-        <a class="btn" href="https://www.instagram.com/petes_creates/" target="_blank" rel="noopener">Watch on Instagram</a>
-        <a class="btn-alt" href="#cast">Meet the gang</a>
+    <div class="intro">
+      <h1>AI films, animated series and commercials</h1>
+      <p>Pete's Creates is a one-person studio in Montréal. I write, direct and produce every piece, from the first idea to the final cut.</p>
+      <div class="row">
+        <a class="btn" href="#contact">Start a project</a>
+        <a class="link" href="#work">Watch the work</a>
       </div>
     </div>
-    <figure class="frame hero-poster">
-      <img src="assets/01_poster_title.jpg" width="1200" height="1604" alt="Barely Built Season 3 poster: Anna points the way from the coffee table while Sienna films a selfie and Peter sits on the floor with his laptop; Ziggie watches from a shelf" fetchpriority="high">
-    </figure>
+    <div class="reel">
+      <a href="#work"><video class="loop" src="assets/video/loop_film.mp4" poster="assets/video/loop_film.jpg" muted loop playsinline preload="none" width="540" height="960" aria-label="Close-up of a robot remembering a boy"></video><span>Short films</span></a>
+      <a href="#series"><video class="loop" src="assets/video/loop_series.mp4" poster="assets/video/loop_series.jpg" muted loop playsinline preload="none" width="540" height="960" aria-label="Animated character Peter carrying three matchas down a hallway"></video><span>Series</span></a>
+      <a href="#clients"><video class="loop" src="assets/video/loop_ad.mp4" poster="assets/video/loop_ad.jpg" muted loop playsinline preload="none" width="540" height="960" aria-label="Animated dietitian in a commercial"></video><span>Commercials</span></a>
+    </div>
+    <dl class="facts">
+      <div><dd data-n="followers">1,519</dd><dt>Instagram followers</dt></div>
+      <div><dd data-n="views" data-short>1.8M</dd><dt>views since October 2026</dt></div>
+      <div><dd data-n="top" data-short>257K</dd><dt>views on the top reel</dt></div>
+    </dl>
   </section>
 
-  <section id="cast" class="section wrap">
-    <div class="panel head">
-      <p class="note">who's who</p>
-      <h2>Meet the cast</h2>
-    </div>
-
-    <figure class="frame wide-video">
-      <video class="loop" poster="assets/video/cast_loop_poster.jpg" width="1280" height="536" muted loop playsinline preload="none" role="img" aria-label="Peter, Anna and Sienna wave at the camera while Ziggie the cat hops in"><source src="assets/video/cast_loop.mp4" type="video/mp4"></video>
-    </figure>
-
-    <div class="cast-grid">
-      <article class="card">
-        <figure class="frame"><img src="assets/03_anna_portrait.jpg" width="900" height="1203" loading="lazy" decoding="async" alt="Anna holding a denim jacket and a measuring tape"></figure>
-        <h3>Anna</h3>
-        <p class="tag">The leader</p>
-        <p>Full of ideas and never short on spontaneity. She runs the whole business from her living room and somehow keeps it all going.</p>
-      </article>
-      <article class="card">
-        <figure class="frame"><img src="assets/04_peter_portrait.jpg" width="900" height="1203" loading="lazy" decoding="async" alt="Peter typing on his laptop on the couch"></figure>
-        <h3>Peter</h3>
-        <p class="tag">The tech guy</p>
-        <p>Builds the website, a little chaotic, with very big dreams. If something breaks, it's probably his fault. If it works, it's definitely his fault.</p>
-      </article>
-      <article class="card">
-        <figure class="frame"><img src="assets/05_sienna_portrait.jpg" width="900" height="1203" loading="lazy" decoding="async" alt="Sienna leaning on the clothing rack with a coffee"></figure>
-        <h3>Sienna</h3>
-        <p class="tag">The stylist &amp; the eye</p>
-        <p>She can make anything look better in seconds. Give her a sad old jacket and watch it become the best thing on the rack.</p>
-      </article>
-      <article class="card">
-        <figure class="frame"><img src="assets/ziggie_solo.jpg" width="690" height="920" loading="lazy" alt="Ziggie the orange tabby sitting and looking up"></figure>
-        <h3>Ziggie</h3>
-        <p class="tag">Peter's cat</p>
-        <p>An orange tabby who never says a word and judges everyone anyway.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="about" class="section wrap about">
-    <div class="panel">
-      <h2>About the series</h2>
-      <p>Barely Built follows three friends in their mid-20s who start a small business from an apartment. They thrift clothes, restyle them and sell them online.</p>
-      <p>It's a comedy about being broke, figuring out adult life and building something of their own, told in a bright, cinematic 3D animated style.</p>
-      <p>Every episode happens in Anna's apartment: terracotta walls, string lights, sticky notes everywhere, and a clothing rack that's always one hanger away from collapsing.</p>
-      <p>Barely Built is an original series by Pete's Creates. New episodes go up on Instagram at <a href="https://www.instagram.com/petes_creates/" target="_blank" rel="noopener">@petes_creates</a>.</p>
-    </div>
-    <figure class="frame about-photo">
-      <img src="assets/08_scene_working.jpg" width="900" height="1600" loading="lazy" alt="Sienna folds clothes at the packing table while Anna looks on and Peter works on the couch with Ziggie">
-    </figure>
-  </section>
-
-  <!-- ============ PART 2: WORK WITH PETE'S CREATES ============ -->
-  <section id="work" class="section wrap">
-    <div class="studio">
-    <div class="panel panel-dark part-head">
-      <p class="eyebrow">The studio</p>
-      <h2>Work with Pete's Creates</h2>
-      <p>I make Barely Built, and I make the same kind of work for brands and people with a story to tell.</p>
-    </div>
-
-    <div class="panel head">
-      <h2>What I make</h2>
-    </div>
-    <div class="offer-grid">
-      <article class="panel offer">
-        <h4>Animated commercials</h4>
-        <p>Short animated ads that tell your brand's story, cut for Instagram.</p>
-      </article>
-      <article class="panel offer">
-        <h4>Custom animated stories</h4>
-        <p>Your idea, your characters or your message, turned into an animated short.</p>
-      </article>
-      <article class="panel offer">
-        <h4>Websites</h4>
-        <p>Fast, mobile-first sites with a look of their own, like this one.</p>
-      </article>
-    </div>
-
-    <article class="feature">
-      <div class="frame feature-video">
-        <video poster="assets/video/commercial_poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Commercial for Celiac Nourrition, 50 seconds"><source src="assets/video/commercial.mp4" type="video/mp4"></video>
+  <section id="work" class="film">
+    <div class="wrap">
+      <video src="assets/video/humanity_gallery.mp4" poster="assets/video/humanity_gallery_poster.jpg" controls playsinline preload="none" width="1200" height="900" aria-label="Humanity Gallery, 27-second short film"></video>
+      <div>
+        <h2>Humanity Gallery</h2>
+        <p class="big">A robot remembers the boy who raised him.</p>
+        <p>In a museum about humans, an old robot guide stops in front of a brain: "the original processor, one of our creators." Then he remembers Peter: the star sticker, the roller coaster, the Christmas tree.</p>
+        <p>Photorealistic sci-fi short, 27 seconds, 2026.</p>
+        <a class="link" href="https://www.instagram.com/reel/Dhk7zeoPKXo/" target="_blank" rel="noopener">See it on Instagram</a>
       </div>
-      <div class="panel feature-text">
-        <p class="tag">Commercial</p>
-        <h3>Celiac Nourrition</h3>
-        <p class="credit">Client: <strong>Celiac Nourrition</strong> &middot; <a href="https://www.instagram.com/celiac.nourrition/" target="_blank" rel="noopener">@celiac.nourrition</a></p>
-        <!-- Client quote: put the one-line quote inside the <p>, then delete the word "hidden" below. -->
-        <blockquote class="quote" hidden><p></p><cite>Celiac Nourrition</cite></blockquote>
-        <p>I made this 50-second animated ad for a nutrition account for people with celiac disease.</p>
-        <p>It plays out in the Barely Built kitchen: a worried Anna, a toaster full of crumbs, and a dietitian who walks in to explain what is safe to eat. My goal was to turn a dry health topic into a short story people want to watch and share.</p>
-        <p>I made it the same way I make the series: AI-animated 3D characters, a script written for the topic, and a vertical cut made for Instagram. Tap play (sound on) to watch.</p>
-      </div>
-    </article>
-
-    <div class="panel head">
-      <h2>Episode results</h2>
-      <p class="sub">Two episodes from the series and how they did on Instagram.</p>
-    </div>
-    <div class="work-grid">
-      <article class="panel result">
-        <a class="frame" href="https://www.instagram.com/reel/DfSW2tAJXBw/" target="_blank" rel="noopener">
-          <img src="assets/work_s2ep7_rent_due_tomorrow.jpg" width="900" height="1600" loading="lazy" alt="Season 2, episode 7, Rent Due Tomorrow: Peter counts coins on the table while Anna and Ziggie watch">
-        </a>
-        <p class="big"><strong>23,183</strong> views</p>
-        <h3>S2 EP7 &middot; Rent Due Tomorrow</h3>
-        <ul class="stats"><li><strong>461</strong> likes</li><li><strong>59</strong> shares</li><li><strong>49</strong> saves</li></ul>
-        <a class="more" href="https://www.instagram.com/reel/DfSW2tAJXBw/" target="_blank" rel="noopener">Watch the reel</a>
-      </article>
-      <article class="panel result">
-        <a class="frame" href="https://www.instagram.com/reel/DfhzNdbBg92/" target="_blank" rel="noopener">
-          <img src="assets/work_s2ep14_paris.jpg" width="900" height="1600" loading="lazy" alt="Season 2, episode 14, Paris: Sienna drinks coffee on a balcony with the Eiffel Tower behind her">
-        </a>
-        <p class="big"><strong>15,112</strong> views</p>
-        <h3>S2 EP14 &middot; Paris</h3>
-        <ul class="stats"><li><strong>275</strong> likes</li><li><strong>49</strong> shares</li><li><strong>31</strong> saves</li></ul>
-        <a class="more" href="https://www.instagram.com/reel/DfhzNdbBg92/" target="_blank" rel="noopener">Watch the reel</a>
-      </article>
-    </div>
     </div>
   </section>
 
-  <section id="contact" class="section wrap">
-    <div class="panel contact">
-      <p class="note">say hi</p>
-      <h2>Let's make something</h2>
-      <p>Have a brand, a story or a website in mind? Leave your name, your email and a note about what you're making. I'll tell you how I can help.</p>
+  <section class="wrap top">
+    <h2>Most watched</h2>
+    <div class="reels">
+      <a class="lead" href="https://www.instagram.com/reel/DhT1ksosXQ6/" target="_blank" rel="noopener">
+        <img src="assets/work_s3ep13_pulling_away.jpg" width="900" height="1600" loading="lazy" alt="Anna hugs Peter at the door while he holds a tray of matchas and looks worried">
+        <div><b data-v="18085539296724397">257,598</b><span>views</span><h3>Pulling Away</h3><p>He finally knocked. He just wasn't really there. <i data-l="18085539296724397">8,903</i> likes, Barely Built season 3.</p></div>
+      </a>
+      <a href="https://www.instagram.com/reel/DfSW2tAJXBw/" target="_blank" rel="noopener">
+        <img src="assets/work_s2ep7_rent_due_tomorrow.jpg" width="900" height="1600" loading="lazy" alt="Peter counts coins on a table while Anna and Ziggie the cat watch">
+        <div><b data-v="18191212510411198">29,054</b><span>views</span><h3>Rent Due Tomorrow</h3></div>
+      </a>
+      <a href="https://www.instagram.com/reel/DheK3hpSSVe/" target="_blank" rel="noopener">
+        <img src="assets/work_s3ep14_friend_or_leader.jpg" width="900" height="1600" loading="lazy" alt="Anna holds Peter's empty hoodie while Sienna comforts her">
+        <div><b data-v="17902485960613733">21,490</b><span>views</span><h3>Friend or Leader</h3></div>
+      </a>
+      <a href="https://www.instagram.com/reel/DfhzNdbBg92/" target="_blank" rel="noopener">
+        <img src="assets/work_s2ep14_paris.jpg" width="900" height="1600" loading="lazy" alt="Sienna drinks coffee on a balcony facing the Eiffel Tower">
+        <div><b data-v="18118118447594980">21,007</b><span>views</span><h3>Paris</h3></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="growth" class="growth">
+    <div class="wrap">
+      <div class="ghead">
+        <h2>From <span id="g0">118</span> to <span data-n="followers">1,519</span> followers</h2>
+        <p>Instagram followers since November 1, 2026.</p>
+      </div>
+      <div id="chart" role="img" aria-label="Line chart of Instagram followers"></div>
+      <p id="stamp" class="stamp"><span></span></p>
+      <details><summary>See the numbers</summary><table><thead><tr><th>Date</th><th>Followers</th></tr></thead><tbody id="tb"></tbody></table></details>
+    </div>
+  </section>
+
+  <section id="clients" class="wrap client">
+    <video src="assets/video/commercial.mp4" poster="assets/video/commercial_poster.jpg" controls playsinline preload="none" width="720" height="1280" aria-label="Commercial for Celiac Nourrition, 50 seconds"></video>
+    <div>
+      <h2>Client work: Celiac Nourrition</h2>
+      <p class="big">A dry health topic, turned into a story people want to finish.</p>
+      <p>A 50-second animated commercial for a nutrition account for people with celiac disease. A worried cook, a toaster full of crumbs, and a dietitian who walks in to explain what is safe to eat.</p>
+      <p>Script, animation and edit by Pete's Creates.</p>
+      <a class="link" href="https://www.instagram.com/celiac.nourrition/" target="_blank" rel="noopener">Visit @celiac.nourrition</a>
+    </div>
+  </section>
+
+  <section id="series" class="series">
+    <div class="wrap">
+      <div>
+        <h2>Barely Built</h2>
+        <p class="big">The studio's original animated series, now in season 3.</p>
+        <p>Three friends in their twenties try to build a clothing brand from one apartment while real life gets in the way. New episodes go up on Instagram.</p>
+        <a class="btn" href="https://www.instagram.com/petes.creates/" target="_blank" rel="noopener">Watch the series</a>
+      </div>
+      <ul>
+        <li><img src="assets/03_anna_portrait.jpg" width="900" height="1203" loading="lazy" alt="Anna holding a denim jacket"><b>Anna</b>The leader</li>
+        <li><img src="assets/04_peter_portrait.jpg" width="900" height="1203" loading="lazy" alt="Peter typing on his laptop"><b>Peter</b>The tech guy</li>
+        <li><img src="assets/05_sienna_portrait.jpg" width="900" height="1203" loading="lazy" alt="Sienna leaning on a clothing rack"><b>Sienna</b>The stylist</li>
+        <li><img src="assets/ziggie_solo.jpg" width="690" height="920" loading="lazy" alt="Ziggie the orange tabby looking up"><b>Ziggie</b>The cat</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" class="wrap services">
+    <h2>What I can make for you</h2>
+    <div>
+      <article><h3>Commercials</h3><p>Short ads that tell your brand's story, animated or photorealistic, cut for Instagram, TikTok and YouTube.</p></article>
+      <article><h3>Short films and series</h3><p>Your idea or your characters, developed into a film or a run of episodes with a consistent cast.</p></article>
+      <article><h3>Websites</h3><p>Fast, mobile-first sites with a look of their own, like this one.</p></article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div>
+        <h2>Start a project</h2>
+        <p>Tell me what you want to make and when you need it. I reply by email.</p>
+        <p>Prefer Instagram? <a href="https://ig.me/m/petes.creates" target="_blank" rel="noopener">Message @petes.creates</a></p>
+      </div>
       <form id="contact-form" novalidate>
         <label for="f-name">Name<input id="f-name" name="name" required autocomplete="name"></label>
         <label for="f-email">Email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
-        <label for="f-note">Note<textarea id="f-note" name="message" rows="5" required placeholder="What are you making?"></textarea></label>
-        <button class="btn" type="submit">Work with me</button>
-        <p id="form-status" class="small" role="status" hidden></p>
+        <label for="f-note">Your project<textarea id="f-note" name="message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Send</button>
+        <p id="form-status" role="status" hidden></p>
       </form>
-      <p class="small">Or DM <a href="https://ig.me/m/petes_creates" target="_blank" rel="noopener">@petes_creates</a> on Instagram.</p>
     </div>
   </section>
 </main>
-
-<footer class="wrap">
-  <p class="wordmark">Pete's Creates</p>
-  <p>&copy; <span id="y"></span> Pete's Creates &middot; Barely Built is an original series by Pete's Creates &middot; <a href="https://www.instagram.com/petes_creates/" target="_blank" rel="noopener">@petes_creates</a></p>
-</footer>
+<footer class="wrap"><p>&copy; <span id="y">2026</span> Pete's Creates, Montréal</p><a href="https://www.instagram.com/petes.creates/" target="_blank" rel="noopener">Instagram</a></footer>
 <script src="script.js"></script>
 </body>
 </html>
