@@ -133,3 +133,4 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:20px;pa
 }
 @media (max-width:420px){.nav nav a[href="#growth"]{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.reels img[src*="s3ep14"]{object-position:50% 20%}
