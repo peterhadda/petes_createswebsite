@@ -134,3 +134,6 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:20px;pa
 @media (max-width:420px){.nav nav a[href="#growth"]{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .reels img[src*="s3ep14"]{object-position:50% 20%}
+.door{background:#f1f4f2}
+.door .client{grid-template-columns:minmax(0,1fr) minmax(0,340px)}
+@media (max-width:860px){.door .client{grid-template-columns:minmax(0,1fr)}.door video{order:-1}}
